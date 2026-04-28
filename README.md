@@ -23,5 +23,3 @@ A custom Unity QA testing tool for screenshot, logging, and bug tracking.
 
 ## Purpose
 This tool simulates a real QA workflow for game testing.
-
-Built for QA / Technical Artist portfolio.
